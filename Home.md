@@ -31,4 +31,16 @@ b2tt-626ezmw641rg04hr67cgoqjk0 192.168.0.13:2377
 
 ssh-keygen
 
+The top-level directory is the root filesystem and contains all of the files required to boot the operating system before other filesystems are mounted, as well as the files required to boot the other filesystems. After boot, all of the other filesystems are mounted at standard mount points as subdirectories of the root.
+
+Contains essential command binaries.
+
+Consists of the static bootloader, kernel executable, and files required to boot the Linux OS.
+
+Contains device files to facilitate access to every hardware device attached to the system. I
+
+Local system configuration files. Configuration files for installed applications may be saved here as well.
+
+Each user on the system has a subdirectory here for storage.
+
 
